@@ -586,6 +586,7 @@ p {
   display: flex;
   align-items: center;
   gap: 0.85rem;
+  width: max-content;
   max-width: min(320px, calc(100% - 24px));
   padding: 0.95rem 1.25rem;
   border-radius: 18px;
@@ -601,6 +602,7 @@ p {
 .vk-badge-card__icon {
   display: grid;
   place-items: center;
+  flex: 0 0 42px;
   width: 42px;
   height: 42px;
   border-radius: 12px;
@@ -1367,8 +1369,10 @@ p {
   }
 
   .vk-badge-card {
-    inset-inline-start: 10px;
-    bottom: 12px;
+    position: static;
+    width: auto;
+    margin-top: -1.6rem;
+    margin-inline: 12px 0;
     padding: 0.8rem 1rem;
   }
 
