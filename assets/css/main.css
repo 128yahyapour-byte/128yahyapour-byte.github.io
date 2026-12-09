@@ -1,0 +1,1603 @@
+/* ==========================================================================
+   vakil — استایل مشترک قالب وردپرس و پیش‌نمایش استاتیک
+   طراحی: مدرن، تیره-روشن، راست‌به‌چپ (RTL)
+   ========================================================================== */
+
+:root {
+  --vk-ink: #0b1220;
+  --vk-navy: #0e2a47;
+  --vk-navy-2: #123a5f;
+  --vk-gold: #c8a45c;
+  --vk-gold-2: #e4cfa1;
+  --vk-gold-3: #f1e7d3;
+  --vk-sand: #f7f5f1;
+  --vk-sand-2: #efeae1;
+  --vk-white: #ffffff;
+  --vk-slate: #5a6472;
+  --vk-line: #e3ddd2;
+  --vk-radius: 22px;
+  --vk-wrap: 1180px;
+  --vk-shadow: 0 30px 70px -42px rgba(11, 18, 32, 0.55);
+  --vk-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+  font-size: clamp(15px, 1.05vw, 17px);
+  line-height: 1.85;
+  color: var(--vk-ink);
+  background: var(--vk-sand);
+  overflow-x: hidden;
+}
+
+body.vk-menu-open {
+  overflow: hidden;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--vk-gold);
+  color: #1a1206;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+p {
+  margin: 0;
+}
+
+.vk-skip {
+  position: absolute;
+  inset-inline-start: -9999px;
+  top: 12px;
+  z-index: 100;
+  background: var(--vk-ink);
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.vk-skip:focus {
+  inset-inline-start: 12px;
+}
+
+/* ---------- چیدمان عمومی ---------- */
+
+.vk-wrap {
+  width: 100%;
+  max-width: var(--vk-wrap);
+  margin-inline: auto;
+  padding-inline: clamp(18px, 4.5vw, 44px);
+}
+
+.vk-section {
+  position: relative;
+  padding-block: clamp(60px, 9vw, 116px);
+}
+
+.vk-section--tight {
+  padding-block: clamp(38px, 5vw, 64px);
+}
+
+.vk-section--sand {
+  background: var(--vk-sand-2);
+}
+
+.vk-section--dark {
+  background: var(--vk-ink);
+  color: #e9e5dd;
+}
+
+.vk-section--navy {
+  background: linear-gradient(160deg, var(--vk-navy) 0%, var(--vk-ink) 78%);
+  color: #e9e5dd;
+}
+
+.vk-section--dark h1,
+.vk-section--dark h2,
+.vk-section--dark h3,
+.vk-section--navy h1,
+.vk-section--navy h2,
+.vk-section--navy h3 {
+  color: #fff;
+}
+
+.vk-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 1.05rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--vk-gold);
+}
+
+.vk-eyebrow::before {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.vk-section--dark .vk-eyebrow,
+.vk-section--navy .vk-eyebrow {
+  color: var(--vk-gold-2);
+}
+
+.vk-head {
+  max-width: 46rem;
+  margin-bottom: clamp(30px, 4.5vw, 54px);
+}
+
+.vk-head h2 {
+  font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+  margin-bottom: 0.85rem;
+}
+
+.vk-head p {
+  color: var(--vk-slate);
+  font-size: 1.02rem;
+}
+
+.vk-section--dark .vk-head p,
+.vk-section--navy .vk-head p {
+  color: #b7bdc8;
+}
+
+.vk-muted {
+  color: var(--vk-slate);
+}
+
+.vk-gold {
+  color: var(--vk-gold);
+}
+
+/* ---------- دکمه‌ها ---------- */
+
+.vk-btn,
+.wp-block-button__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.65rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: transform 0.25s var(--vk-ease), background 0.25s, color 0.25s,
+    border-color 0.25s, box-shadow 0.25s;
+}
+
+.vk-btn:hover,
+.wp-block-button__link:hover {
+  transform: translateY(-2px);
+}
+
+.vk-btn--gold,
+.vk-btn-gold .wp-block-button__link {
+  background: var(--vk-gold);
+  color: #1a1206;
+  box-shadow: 0 16px 34px -22px rgba(200, 164, 92, 0.9);
+}
+
+.vk-btn--gold:hover,
+.vk-btn-gold .wp-block-button__link:hover {
+  background: #d8b772;
+}
+
+.vk-btn--ink,
+.vk-btn-ink .wp-block-button__link {
+  background: var(--vk-ink);
+  color: #fff;
+}
+
+.vk-btn--ink:hover {
+  background: var(--vk-navy);
+}
+
+.vk-btn--ghost,
+.vk-btn-ghost .wp-block-button__link {
+  background: transparent;
+  border-color: rgba(11, 18, 32, 0.18);
+  color: var(--vk-ink);
+}
+
+.vk-section--dark .vk-btn--ghost,
+.vk-section--navy .vk-btn--ghost,
+.vk-section--dark .vk-btn-ghost .wp-block-button__link,
+.vk-section--navy .vk-btn-ghost .wp-block-button__link {
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #f1ede4;
+}
+
+.vk-btn--ghost:hover {
+  background: rgba(11, 18, 32, 0.05);
+}
+
+.vk-section--dark .vk-btn--ghost:hover,
+.vk-section--navy .vk-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.vk-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--vk-navy);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.25s, color 0.25s;
+}
+
+.vk-link:hover {
+  color: var(--vk-gold);
+  border-color: currentColor;
+}
+
+/* ---------- سربرگ ---------- */
+
+.vk-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(247, 245, 241, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--vk-line);
+  transition: box-shadow 0.3s, background 0.3s;
+}
+
+.vk-header.is-stuck {
+  background: rgba(247, 245, 241, 0.96);
+  box-shadow: 0 18px 40px -34px rgba(11, 18, 32, 0.8);
+}
+
+.vk-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 80px;
+}
+
+.vk-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+}
+
+.vk-brand__mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(150deg, var(--vk-navy), var(--vk-navy-2));
+  color: var(--vk-gold-2);
+  font-weight: 700;
+  font-size: 1.15rem;
+  flex: none;
+}
+
+.vk-brand__name {
+  display: block;
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.4;
+}
+
+.vk-brand__tag {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--vk-slate);
+  line-height: 1.5;
+}
+
+.vk-demo-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-demo-nav a {
+  position: relative;
+  display: inline-block;
+  padding-block: 0.35rem;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: #2c3644;
+  text-decoration: none;
+}
+
+.vk-demo-nav a::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--vk-gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s var(--vk-ease);
+}
+
+.vk-demo-nav a:hover::after,
+.vk-demo-nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.vk-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.vk-header__phone {
+  display: none;
+}
+
+.vk-burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--vk-line);
+  border-radius: 12px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.vk-burger span,
+.vk-burger span::before,
+.vk-burger span::after {
+  display: block;
+  width: 20px;
+  height: 1.6px;
+  margin-inline: auto;
+  background: var(--vk-ink);
+  content: "";
+  position: relative;
+  transition: transform 0.25s, opacity 0.25s;
+}
+
+.vk-burger span::before {
+  position: absolute;
+  top: -6px;
+}
+
+.vk-burger span::after {
+  position: absolute;
+  top: 6px;
+}
+
+.vk-burger[aria-expanded="true"] span {
+  background: transparent;
+}
+
+.vk-burger[aria-expanded="true"] span::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.vk-burger[aria-expanded="true"] span::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+/* ناوبری بلاک وردپرس */
+.vk-header .wp-block-navigation {
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+.vk-header .wp-block-navigation__container {
+  gap: 1.7rem;
+}
+
+.vk-header .wp-block-navigation-item__content {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: #2c3644;
+  text-decoration: none;
+}
+
+.vk-header .wp-block-site-title,
+.vk-header .wp-block-site-title a {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--vk-ink);
+  text-decoration: none;
+}
+
+.vk-header .wp-block-site-title a:hover {
+  color: var(--vk-navy);
+}
+
+/* ---------- هیرو ---------- */
+
+.vk-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(48px, 7vw, 96px) clamp(56px, 8vw, 104px);
+  background: linear-gradient(180deg, var(--vk-sand) 0%, #fbfaf7 62%, var(--vk-sand) 100%);
+}
+
+.vk-hero::before,
+.vk-hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.vk-hero::before {
+  inset-inline-end: -180px;
+  top: -220px;
+  width: 620px;
+  height: 620px;
+  background: radial-gradient(
+    circle at center,
+    rgba(200, 164, 92, 0.18),
+    rgba(200, 164, 92, 0) 68%
+  );
+}
+
+.vk-hero::after {
+  inset-inline-start: -220px;
+  bottom: -260px;
+  width: 560px;
+  height: 560px;
+  background: radial-gradient(
+    circle at center,
+    rgba(14, 42, 71, 0.12),
+    rgba(14, 42, 71, 0) 70%
+  );
+}
+
+.vk-hero__grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+.vk-hero__title {
+  font-size: clamp(2rem, 4.4vw, 3.35rem);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.15rem;
+}
+
+.vk-hero__title em {
+  font-style: normal;
+  color: var(--vk-navy);
+  background: linear-gradient(180deg, transparent 62%, rgba(200, 164, 92, 0.38) 62%);
+  padding-inline: 0.1em;
+}
+
+.vk-hero__lead {
+  max-width: 34rem;
+  color: #475061;
+  font-size: 1.03rem;
+  margin-bottom: 1.75rem;
+}
+
+.vk-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.vk-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--vk-line);
+}
+
+.vk-hero__meta-item strong {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--vk-navy);
+  line-height: 1.35;
+}
+
+.vk-hero__meta-item span {
+  font-size: 0.83rem;
+  color: var(--vk-slate);
+}
+
+.vk-hero__media {
+  position: relative;
+}
+
+.vk-portrait {
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+  background: linear-gradient(160deg, var(--vk-navy), var(--vk-ink));
+  box-shadow: 0 40px 80px -48px rgba(11, 18, 32, 0.75);
+  margin: 0;
+}
+
+.vk-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.vk-portrait figcaption {
+  display: none;
+}
+
+.vk-badge-card {
+  position: absolute;
+  inset-inline-start: -18px;
+  bottom: 34px;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem 1.25rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(227, 221, 210, 0.9);
+  box-shadow: var(--vk-shadow);
+  backdrop-filter: blur(10px);
+}
+
+.vk-badge-card__icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--vk-gold-3);
+  color: var(--vk-navy);
+  font-size: 1.1rem;
+}
+
+.vk-badge-card strong {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.vk-badge-card span {
+  font-size: 0.76rem;
+  color: var(--vk-slate);
+}
+
+.vk-hero__chip {
+  position: absolute;
+  inset-inline-end: -14px;
+  top: 28px;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: var(--vk-ink);
+  color: var(--vk-gold-2);
+  font-size: 0.76rem;
+  font-weight: 600;
+  box-shadow: var(--vk-shadow);
+}
+
+/* ---------- نوار اعتماد ---------- */
+
+.vk-trust {
+  border-block: 1px solid var(--vk-line);
+  background: #fbfaf7;
+}
+
+.vk-trust__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-trust__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.86rem;
+  color: var(--vk-slate);
+}
+
+.vk-trust__list li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--vk-gold);
+  flex: none;
+}
+
+/* ---------- کارت‌های خدمات ---------- */
+
+.vk-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+}
+
+.vk-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: clamp(22px, 2.6vw, 32px);
+  border: 1px solid var(--vk-line);
+  border-radius: var(--vk-radius);
+  background: var(--vk-white);
+  box-shadow: 0 24px 50px -46px rgba(11, 18, 32, 0.6);
+  transition: transform 0.35s var(--vk-ease), box-shadow 0.35s, border-color 0.35s;
+}
+
+.vk-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(200, 164, 92, 0.55);
+  box-shadow: 0 36px 66px -44px rgba(11, 18, 32, 0.55);
+}
+
+.vk-card__num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--vk-gold);
+}
+
+.vk-card h3 {
+  font-size: 1.15rem;
+}
+
+.vk-card p {
+  color: var(--vk-slate);
+  font-size: 0.94rem;
+}
+
+.vk-card .vk-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.vk-card--dark {
+  background: linear-gradient(160deg, var(--vk-navy), var(--vk-ink));
+  border-color: transparent;
+  color: #eae6dd;
+}
+
+.vk-card--dark h3 {
+  color: #fff;
+}
+
+.vk-card--dark p {
+  color: #b9c0cc;
+}
+
+.vk-card--dark .vk-link {
+  color: var(--vk-gold-2);
+}
+
+/* ---------- درباره ---------- */
+
+.vk-about {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(30px, 5vw, 68px);
+  align-items: start;
+}
+
+.vk-about__body p + p {
+  margin-top: 1rem;
+}
+
+.vk-about__body {
+  color: #414b59;
+}
+
+.vk-panel {
+  padding: clamp(22px, 2.6vw, 32px);
+  border: 1px solid var(--vk-line);
+  border-radius: var(--vk-radius);
+  background: var(--vk-white);
+  box-shadow: var(--vk-shadow);
+}
+
+.vk-panel h3 {
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.vk-checklist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.vk-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 0.92rem;
+  color: #3d4755;
+}
+
+.vk-checklist li::before {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 0.35rem;
+  border-radius: 50%;
+  background: var(--vk-gold-3);
+  box-shadow: inset 0 0 0 1px rgba(200, 164, 92, 0.7);
+}
+
+.vk-sign {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--vk-line);
+  font-size: 0.86rem;
+  color: var(--vk-slate);
+}
+
+.vk-sign strong {
+  display: block;
+  font-size: 1.02rem;
+  color: var(--vk-ink);
+  font-weight: 700;
+}
+
+/* ---------- مراحل کار ---------- */
+
+.vk-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+  counter-reset: vk-step;
+}
+
+.vk-step {
+  position: relative;
+  padding: 1.6rem 1.4rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.vk-step__num {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  background: rgba(200, 164, 92, 0.16);
+  color: var(--vk-gold-2);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.vk-step h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+.vk-step p {
+  font-size: 0.9rem;
+  color: #b7bdc8;
+}
+
+/* ---------- نظرات ---------- */
+
+.vk-quotes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+}
+
+.vk-quote {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: clamp(22px, 2.6vw, 30px);
+  border-radius: var(--vk-radius);
+  border: 1px solid var(--vk-line);
+  background: var(--vk-white);
+}
+
+.vk-quote::before {
+  content: "”";
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--vk-gold);
+}
+
+.vk-quote p {
+  font-size: 0.95rem;
+  color: #414b59;
+}
+
+.vk-quote footer {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--vk-line);
+  font-size: 0.85rem;
+}
+
+.vk-quote footer strong {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--vk-ink);
+}
+
+.vk-quote footer span {
+  color: var(--vk-slate);
+  font-size: 0.78rem;
+}
+
+/* ---------- پرسش‌های متداول ---------- */
+
+.vk-faq {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(28px, 4vw, 60px);
+  align-items: start;
+}
+
+.vk-accordion {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.vk-accordion details {
+  padding: 1.1rem 1.35rem;
+  border: 1px solid var(--vk-line);
+  border-radius: 16px;
+  background: var(--vk-white);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.vk-accordion details[open] {
+  border-color: rgba(200, 164, 92, 0.6);
+  box-shadow: 0 22px 44px -40px rgba(11, 18, 32, 0.7);
+}
+
+.vk-accordion summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.97rem;
+  list-style: none;
+}
+
+.vk-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.vk-accordion summary::after {
+  content: "+";
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--vk-line);
+  color: var(--vk-navy);
+  font-size: 0.95rem;
+  transition: transform 0.25s, background 0.25s;
+}
+
+.vk-accordion details[open] summary::after {
+  content: "−";
+  background: var(--vk-gold-3);
+  border-color: transparent;
+}
+
+.vk-accordion p {
+  margin-top: 0.85rem;
+  font-size: 0.92rem;
+  color: var(--vk-slate);
+}
+
+/* ---------- نوار فراخوان ---------- */
+
+.vk-cta {
+  position: relative;
+  overflow: hidden;
+  border-radius: clamp(24px, 3vw, 34px);
+  padding: clamp(30px, 5vw, 58px);
+  background: linear-gradient(140deg, var(--vk-navy) 0%, var(--vk-ink) 72%);
+  color: #efece5;
+}
+
+.vk-cta::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: -110px;
+  top: -110px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at center,
+    rgba(200, 164, 92, 0.3),
+    rgba(200, 164, 92, 0) 70%
+  );
+}
+
+.vk-cta__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.6rem;
+}
+
+.vk-cta h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  margin-bottom: 0.55rem;
+  color: #fff;
+}
+
+.vk-cta p {
+  color: #bfc6d1;
+  font-size: 0.96rem;
+  max-width: 34rem;
+}
+
+.vk-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+/* ---------- تماس ---------- */
+
+.vk-contact {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(26px, 4vw, 56px);
+  align-items: start;
+}
+
+.vk-contact__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-contact__item {
+  padding: 1.15rem 1.3rem;
+  border: 1px solid var(--vk-line);
+  border-radius: 18px;
+  background: var(--vk-white);
+}
+
+.vk-contact__item span {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--vk-slate);
+  margin-bottom: 0.35rem;
+}
+
+.vk-contact__item strong,
+.vk-contact__item a {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--vk-ink);
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+.vk-contact__item a:hover {
+  color: var(--vk-gold);
+}
+
+.vk-contact__note {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+  color: var(--vk-slate);
+}
+
+.vk-note-card {
+  padding: clamp(22px, 2.6vw, 30px);
+  border-radius: var(--vk-radius);
+  border: 1px solid rgba(200, 164, 92, 0.4);
+  background: linear-gradient(170deg, #fffdf8, var(--vk-gold-3));
+  box-shadow: var(--vk-shadow);
+}
+
+.vk-note-card h3 {
+  font-size: 1.08rem;
+  margin-bottom: 0.7rem;
+}
+
+.vk-note-card p {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.vk-note-card .vk-btn {
+  margin-top: 1.2rem;
+}
+
+.vk-hours {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: #4b5563;
+}
+
+.vk-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px dashed rgba(11, 18, 32, 0.12);
+}
+
+.vk-hours li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* ---------- پابرگ ---------- */
+
+.vk-footer {
+  background: var(--vk-ink);
+  color: #b8bfca;
+  padding-block: clamp(48px, 6vw, 76px) 1.5rem;
+}
+
+.vk-footer a {
+  text-decoration: none;
+  color: #d3d8e0;
+  transition: color 0.25s;
+}
+
+.vk-footer a:hover {
+  color: var(--vk-gold-2);
+}
+
+.vk-footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr 1fr;
+  gap: clamp(24px, 4vw, 48px);
+}
+
+.vk-footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.vk-footer__brand .vk-brand__mark {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.vk-footer p {
+  font-size: 0.88rem;
+  line-height: 1.9;
+}
+
+.vk-footer h4 {
+  font-size: 0.92rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.vk-footer__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.87rem;
+}
+
+.vk-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: clamp(30px, 4vw, 48px);
+  padding-top: 1.3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.78rem;
+  color: #8d95a2;
+}
+
+.vk-footer__legal {
+  max-width: 44rem;
+  font-size: 0.74rem;
+  line-height: 1.9;
+  color: #7d8695;
+}
+
+/* ---------- انیمیشن ورود ---------- */
+
+.vk-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s var(--vk-ease), transform 0.7s var(--vk-ease);
+  will-change: opacity, transform;
+}
+
+.vk-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- بازنویسی بلاک‌های وردپرس ---------- */
+
+.wp-block-group.vk-section,
+.wp-block-group.alignfull {
+  margin-block: 0;
+}
+
+.vk-section .wp-block-buttons {
+  gap: 0.7rem;
+  margin: 0;
+}
+
+.vk-section .wp-block-button {
+  margin: 0;
+}
+
+.vk-section .wp-block-image {
+  margin: 0;
+}
+
+.vk-card .wp-block-heading,
+.vk-step .wp-block-heading,
+.vk-note-card .wp-block-heading {
+  margin: 0;
+}
+
+.vk-hero__meta .wp-block-group {
+  gap: 0.15rem;
+}
+
+.vk-hero__meta .wp-block-heading {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--vk-navy);
+}
+
+.vk-hero__meta p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--vk-slate);
+}
+
+.vk-accordion .wp-block-details {
+  padding: 1.1rem 1.35rem;
+  border: 1px solid var(--vk-line);
+  border-radius: 16px;
+  background: var(--vk-white);
+}
+
+.vk-accordion .wp-block-details summary {
+  font-weight: 600;
+  font-size: 0.97rem;
+}
+
+/* ---------- واکنش‌گرایی ---------- */
+
+@media (max-width: 1080px) {
+  .vk-header__phone {
+    display: none;
+  }
+
+  .vk-demo-nav ul {
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .vk-burger {
+    display: inline-block;
+  }
+
+  .vk-header__actions .vk-btn {
+    display: none;
+  }
+
+  .vk-demo-nav {
+    position: fixed;
+    inset: 80px 0 auto 0;
+    z-index: 55;
+    padding: 1.2rem clamp(18px, 5vw, 40px) 1.8rem;
+    background: var(--vk-sand);
+    border-bottom: 1px solid var(--vk-line);
+    box-shadow: 0 30px 50px -40px rgba(11, 18, 32, 0.8);
+    transform: translateY(-12px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.28s, transform 0.28s, visibility 0.28s;
+  }
+
+  .vk-demo-nav.is-open {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .vk-demo-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .vk-demo-nav li + li {
+    border-top: 1px solid var(--vk-line);
+  }
+
+  .vk-demo-nav a {
+    display: block;
+    padding-block: 0.95rem;
+    font-size: 1rem;
+  }
+
+  .vk-hero__grid,
+  .vk-about,
+  .vk-faq,
+  .vk-contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vk-cards,
+  .vk-quotes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vk-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vk-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vk-hero__media {
+    max-width: 460px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .vk-header__inner {
+    min-height: 70px;
+  }
+
+  .vk-brand__tag {
+    display: none;
+  }
+
+  .vk-cards,
+  .vk-quotes,
+  .vk-steps,
+  .vk-contact__list,
+  .vk-footer__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vk-hero__meta {
+    gap: 1.2rem 1.6rem;
+  }
+
+  .vk-hero__meta-item strong {
+    font-size: 1.3rem;
+  }
+
+  .vk-badge-card {
+    inset-inline-start: 10px;
+    bottom: 12px;
+    padding: 0.8rem 1rem;
+  }
+
+  .vk-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .vk-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .vk-btn:hover,
+  .wp-block-button__link:hover,
+  .vk-card:hover {
+    transform: none;
+  }
+}
+
+
+/* ==========================================================================
+   سازگاری با بلاک‌های وردپرس
+   ========================================================================== */
+
+.vk-quote {
+  margin: 0;
+  border: 0;
+  quotes: none;
+}
+
+.vk-quote cite {
+  display: block;
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--vk-line);
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--vk-slate);
+}
+
+.vk-quote cite br {
+  display: none;
+}
+
+.vk-steps .wp-block-heading,
+.vk-card--dark .wp-block-heading {
+  color: #fff;
+}
+
+.vk-contact__label {
+  margin: 0 0 0.35rem;
+  font-size: 0.76rem;
+  color: var(--vk-slate);
+}
+
+.vk-contact__value {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--vk-ink);
+}
+
+.vk-contact__value a {
+  color: var(--vk-ink);
+  text-decoration: none;
+}
+
+.vk-contact__value a:hover {
+  color: var(--vk-gold);
+}
+
+.vk-footer .wp-block-site-title,
+.vk-footer .wp-block-site-title a {
+  margin: 0;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.vk-footer .wp-block-heading {
+  margin: 0 0 1rem;
+  color: #fff;
+  font-size: 0.92rem;
+}
+
+.vk-footer .wp-block-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.87rem;
+}
+
+.vk-footer .wp-block-list li {
+  margin: 0;
+}
+
+.vk-header .wp-block-site-logo img {
+  border-radius: 12px;
+}
+
+.vk-hero__media .wp-block-image {
+  margin: 0;
+}
+
+.vk-archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+}
+
+.vk-archive-grid > * {
+  padding: clamp(20px, 2.4vw, 28px);
+  border: 1px solid var(--vk-line);
+  border-radius: var(--vk-radius);
+  background: var(--vk-white);
+}
+
+.vk-single .wp-block-post-content > * + *,
+.vk-page .wp-block-post-content > * + * {
+  margin-top: 1.1rem;
+}
+
+.vk-single .wp-block-post-content a,
+.vk-page .wp-block-post-content a {
+  color: var(--vk-navy);
+}
+
+.vk-single .wp-block-post-title,
+.vk-page .wp-block-post-title {
+  margin-bottom: 1.4rem;
+}
+
+.vk-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  font-size: 0.84rem;
+  color: var(--vk-slate);
+}
+
+@media (max-width: 960px) {
+  .vk-archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .vk-archive-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* ---------- جزئیات الگوهای وردپرس ---------- */
+
+.vk-badge-card p {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.55;
+  color: var(--vk-slate);
+}
+
+.vk-card > p > a {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--vk-navy);
+  text-decoration: none;
+}
+
+.vk-card > p > a:hover {
+  color: var(--vk-gold);
+}
+
+.vk-card--dark > p > a {
+  color: var(--vk-gold-2);
+}
+
+.vk-about__body .wp-block-heading {
+  margin-bottom: 1rem;
+  font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+}
+
+.vk-about__body > p {
+  color: #414b59;
+}
+
+.vk-about__body > p + p {
+  margin-top: 1rem;
+}
+
+.vk-sign strong {
+  display: block;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--vk-ink);
+}
+
+.vk-panel .wp-block-heading,
+.vk-note-card .wp-block-heading {
+  margin-bottom: 1rem;
+}
+
+.vk-note-card .wp-block-buttons {
+  margin-top: 1.2rem;
+}
+
+.vk-faq .wp-block-buttons {
+  margin-top: 1.4rem;
+}
+
+.vk-cta .wp-block-heading {
+  margin-bottom: 0.55rem;
+}
+
+.vk-single .wp-block-post-terms {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+}
+
+.vk-page .wp-block-post-title,
+.vk-single .wp-block-post-title {
+  margin-bottom: 1.4rem;
+}
