@@ -29,7 +29,7 @@
 		<!-- wp:group {"className":"vk-quotes","layout":{"type":"default"}} -->
 		<div class="wp-block-group vk-quotes">
 			<!-- wp:quote {"className":"vk-quote"} -->
-			<blockquote class="wp-block-quote vk-quote"><!-- wp:paragraph --><p>پرونده‌ی ملکی‌ام دو سال معطل مانده بود. از جلسه‌ی اول نقشه‌ی مشخصی برای هر مرحله گرفتم و در هر جلسه می‌دانستم چه اتفاقی قرار است بیفتد.</p><!-- /wp:paragraph --><cite>ر. ک. — دعوای ملکی، تهران</cite></blockquote>
+			<blockquote class="wp-block-quote vk-quote"><!-- wp:paragraph --><p>پرونده‌ی ملکی‌ام دو سال معطل مانده بود. از جلسه‌ی اول نقشه‌ی مشخصی برای هر مرحله گرفتم و در هر جلسه می‌دانستم چه اتفاقی قرار است بیفتد.</p><!-- /wp:paragraph --><cite>ر. ک. — دعوای ملکی، مشهد</cite></blockquote>
 			<!-- /wp:quote -->
 
 			<!-- wp:quote {"className":"vk-quote"} -->

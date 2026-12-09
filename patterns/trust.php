@@ -14,8 +14,9 @@
 	<div class="wp-block-group vk-wrap">
 		<!-- wp:list {"className":"vk-trust__list"} -->
 		<ul class="wp-block-list vk-trust__list">
-			<!-- wp:list-item --><li>عضو کانون وکلای دادگستری مرکز</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li>کارشناسی ارشد حقوق خصوصی</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li>پروانه وکالت پایه یک — شماره ۴۸۷۶۱</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li>مرکز وکلا، کارشناسان رسمی و مشاوران خانواده — خراسان رضوی</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li>تاریخ صدور پروانه ۱۳۹۹/۰۹/۰۵</li><!-- /wp:list-item -->
 			<!-- wp:list-item --><li>وکیل پایه یک دادگستری</li><!-- /wp:list-item -->
 			<!-- wp:list-item --><li>مشاور حقوقی شرکت‌ها</li><!-- /wp:list-item -->
 			<!-- wp:list-item --><li>دادرسی در تمام مراجع قضایی</li><!-- /wp:list-item -->

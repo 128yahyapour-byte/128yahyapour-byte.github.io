@@ -29,7 +29,7 @@
 			<!-- wp:group {"className":"vk-sign","layout":{"type":"default"}} -->
 			<div class="wp-block-group vk-sign">
 				<!-- wp:paragraph -->
-				<p><strong>هاله خلیلی</strong>وکیل پایه یک دادگستری، عضویت کانون وکلای مرکز</p>
+				<p><strong>هاله خلیلی</strong>وکیل پایه یک دادگستری — پروانه ۴۸۷۶۱، صادره ۱۳۹۹/۰۹/۰۵</p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -44,7 +44,8 @@
 			<!-- wp:list {"className":"vk-checklist"} -->
 			<ul class="wp-block-list vk-checklist">
 				<!-- wp:list-item --><li>کارشناسی ارشد حقوق خصوصی، دانشگاه تهران</li><!-- /wp:list-item -->
-				<!-- wp:list-item --><li>پروانه وکالت پایه یک دادگستری، کانون وکلای مرکز</li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li>پروانه وکالت پایه یک، شماره ۴۸۷۶۱ — صدور ۱۳۹۹/۰۹/۰۵</li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li>مرکز وکلا، کارشناسان رسمی و مشاوران خانواده قوه قضائیه — خراسان رضوی، مشهد</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>۱۸ سال وکالت در دعاوی خانواده و حقوقی</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>مشاور حقوقی شرکت‌ها در قراردادها و دعاوی کار</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>مدرس کارگاه «تنظیم قرارداد و مدیریت ریسک حقوقی»</li><!-- /wp:list-item -->

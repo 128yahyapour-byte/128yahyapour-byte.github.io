@@ -68,10 +68,21 @@
 					<!-- wp:group {"className":"vk-contact__item","layout":{"type":"default"}} -->
 					<div class="wp-block-group vk-contact__item">
 						<!-- wp:paragraph {"className":"vk-contact__label"} -->
+						<p class="vk-contact__label">پروانه وکالت</p>
+						<!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"vk-contact__value"} -->
+						<p class="vk-contact__value">شماره ۴۸۷۶۱ — صدور ۱۳۹۹/۰۹/۰۵</p>
+						<!-- /wp:paragraph -->
+					</div>
+					<!-- /wp:group -->
+
+					<!-- wp:group {"className":"vk-contact__item","layout":{"type":"default"}} -->
+					<div class="wp-block-group vk-contact__item">
+						<!-- wp:paragraph {"className":"vk-contact__label"} -->
 						<p class="vk-contact__label">نشانی دفتر</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value">تهران، خیابان ولی‌عصر، بالاتر از پارک ساعی، پلاک ۱۲۴۰، طبقه سوم</p>
+						<p class="vk-contact__value">مشهد، بلوار صیاد شیرازی، نبش صیاد ۱۳، طبقه اول</p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
@@ -82,7 +93,7 @@
 						<p class="vk-contact__label">دسترسی</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value">مترو ساعی — پارکینگ اختصاصی ساختمان</p>
+						<p class="vk-contact__value">از بلوار صیاد شیرازی — نزدیک به نبش صیاد ۱۳</p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
@@ -109,7 +120,7 @@
 				<!-- wp:buttons -->
 				<div class="wp-block-buttons">
 					<!-- wp:button {"className":"vk-btn-ink"} -->
-					<div class="wp-block-button vk-btn-ink"><a class="wp-block-button__link wp-element-button" href="tel:+982188990011">تماس با دفتر</a></div>
+					<div class="wp-block-button vk-btn-ink"><a class="wp-block-button__link wp-element-button" href="tel:+989151195197">تماس با دفتر</a></div>
 					<!-- /wp:button -->
 				</div>
 				<!-- /wp:buttons -->
