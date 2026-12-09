@@ -82,7 +82,7 @@
 						<p class="vk-contact__label">نشانی دفتر</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value">مشهد، بلوار صیاد شیرازی، نبش صیاد ۱۳، طبقه اول</p>
+						<p class="vk-contact__value">مشهد، بلوار صیاد شیرازی، نبش صیاد ۱۳، ساختمان ایساتیس، طبقه اول</p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
@@ -93,7 +93,7 @@
 						<p class="vk-contact__label">دسترسی</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value">از بلوار صیاد شیرازی — نزدیک به نبش صیاد ۱۳</p>
+						<p class="vk-contact__value">ساختمان ایساتیس، نبش صیاد ۱۳ — از بلوار صیاد شیرازی</p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
