@@ -514,7 +514,14 @@ p {
 .vk-hero__title em {
   font-style: normal;
   color: var(--vk-navy);
-  background: linear-gradient(180deg, transparent 62%, rgba(200, 164, 92, 0.38) 62%);
+  background-image: linear-gradient(
+    180deg,
+    rgba(200, 164, 92, 0.45),
+    rgba(200, 164, 92, 0.45)
+  );
+  background-repeat: no-repeat;
+  background-position: 0 94%;
+  background-size: 100% 0.16em;
   padding-inline: 0.1em;
 }
 
@@ -624,8 +631,9 @@ p {
 
 .vk-hero__chip {
   position: absolute;
-  inset-inline-end: -14px;
-  top: 28px;
+  inset-inline-end: 12px;
+  top: -16px;
+  z-index: 3;
   padding: 0.55rem 1rem;
   border-radius: 999px;
   background: var(--vk-ink);
@@ -1369,10 +1377,11 @@ p {
   }
 
   .vk-badge-card {
-    position: static;
+    position: relative;
+    z-index: 2;
     width: auto;
-    margin-top: -1.6rem;
-    margin-inline: 12px 0;
+    margin-top: -2.2rem;
+    margin-inline: 14px 0;
     padding: 0.8rem 1rem;
   }
 
