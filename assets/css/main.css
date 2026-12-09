@@ -565,6 +565,7 @@ p {
   background: linear-gradient(160deg, var(--vk-navy), var(--vk-ink));
   box-shadow: 0 40px 80px -48px rgba(11, 18, 32, 0.75);
   margin: 0;
+  aspect-ratio: 4 / 5;
 }
 
 .vk-portrait img {
@@ -585,12 +586,16 @@ p {
   display: flex;
   align-items: center;
   gap: 0.85rem;
+  max-width: min(320px, calc(100% - 24px));
   padding: 0.95rem 1.25rem;
   border-radius: 18px;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.96);
   border: 1px solid rgba(227, 221, 210, 0.9);
   box-shadow: var(--vk-shadow);
-  backdrop-filter: blur(10px);
+}
+
+.vk-badge-card > span:last-child {
+  min-width: 0;
 }
 
 .vk-badge-card__icon {
@@ -1187,14 +1192,11 @@ p {
 /* ---------- انیمیشن ورود ---------- */
 
 .vk-js .vk-reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.7s var(--vk-ease), transform 0.7s var(--vk-ease);
-  will-change: opacity, transform;
+  transform: translateY(14px);
+  transition: transform 0.7s var(--vk-ease);
 }
 
 .vk-js .vk-reveal.is-in {
-  opacity: 1;
   transform: none;
 }
 
