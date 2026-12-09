@@ -11,6 +11,15 @@
 
 ---
 
+## نسخه‌ی منتشرشده
+
+- نسخه‌ی زنده: <https://128yahyapour-byte.github.io/>
+- مخزن: <https://github.com/128yahyapour-byte/128yahyapour-byte.github.io>
+- همین صفحه‌ی `index.html` است که با GitHub Pages منتشر می‌شود؛ قالب وردپرس در همان مخزن
+  نگه‌داری می‌شود و در انتشار سایت نقشی ندارد.
+
+---
+
 ## پیش‌نمایش بدون وردپرس
 
 ![پیش‌نمایش طرح — نمای موبایل](assets/img/design-preview.svg)
