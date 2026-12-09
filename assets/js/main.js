@@ -4,6 +4,13 @@
 
   var doc = document;
 
+  /* انیمیشن ورود فقط وقتی فعال می‌شود که مرورگر IntersectionObserver داشته باشد؛
+     بدون جاوااسکریپت یا در مرورگرهای قدیمی همه‌ی بخش‌ها دیده می‌شوند. */
+  var revealSupported = "IntersectionObserver" in window;
+  if (revealSupported) {
+    doc.documentElement.classList.add("vk-js");
+  }
+
   /* منوی موبایل (پیش‌نمایش استاتیک) */
   var burger = doc.querySelector(".vk-burger");
   var nav = doc.querySelector(".vk-demo-nav");
@@ -47,7 +54,7 @@
   var items = doc.querySelectorAll(".vk-reveal");
 
   if (items.length) {
-    if (!("IntersectionObserver" in window)) {
+    if (!revealSupported) {
       items.forEach(function (el) {
         el.classList.add("is-in");
       });

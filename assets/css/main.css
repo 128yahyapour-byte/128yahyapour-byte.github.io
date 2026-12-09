@@ -276,15 +276,13 @@ p {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(247, 245, 241, 0.86);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: var(--vk-sand);
   border-bottom: 1px solid var(--vk-line);
   transition: box-shadow 0.3s, background 0.3s;
 }
 
 .vk-header.is-stuck {
-  background: rgba(247, 245, 241, 0.96);
+  background: var(--vk-sand);
   box-shadow: 0 18px 40px -34px rgba(11, 18, 32, 0.8);
 }
 
@@ -1188,14 +1186,14 @@ p {
 
 /* ---------- انیمیشن ورود ---------- */
 
-.vk-reveal {
+.vk-js .vk-reveal {
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 0.7s var(--vk-ease), transform 0.7s var(--vk-ease);
   will-change: opacity, transform;
 }
 
-.vk-reveal.is-in {
+.vk-js .vk-reveal.is-in {
   opacity: 1;
   transform: none;
 }
@@ -1338,6 +1336,10 @@ p {
 }
 
 @media (max-width: 640px) {
+  .vk-hero::after {
+    display: none;
+  }
+
   .vk-header__inner {
     min-height: 70px;
   }
@@ -1379,7 +1381,7 @@ p {
     scroll-behavior: auto;
   }
 
-  .vk-reveal {
+  .vk-js .vk-reveal {
     opacity: 1;
     transform: none;
     transition: none;
