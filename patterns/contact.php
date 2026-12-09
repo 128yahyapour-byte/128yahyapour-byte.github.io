@@ -71,7 +71,7 @@
 						<p class="vk-contact__label">پروانه وکالت</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value">شماره ۴۸۷۶۱ — صدور ۱۳۹۹/۰۹/۰۵</p>
+						<p class="vk-contact__value">شماره ۴۸۷۶۱</p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->

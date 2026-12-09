@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://128yahyapour-byte.github.io/sitemap.xml

@@ -71,3 +71,76 @@ function vakil_assets() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'vakil_assets' );
+
+
+/**
+ * سئوی پایه: عنوان، توضیح، Open Graph و داده‌ی ساختاریافته برای صفحه‌ی نخست.
+ * اگر افزونه‌ی سئو نصب باشد، عنوان و توضیح آن اولویت دارد.
+ */
+function vakil_seo_title_tag() {
+	add_theme_support( 'title-tag' );
+}
+add_action( 'after_setup_theme', 'vakil_seo_title_tag' );
+
+function vakil_seo_meta() {
+	if ( ! is_front_page() ) {
+		return;
+	}
+
+	$name        = get_bloginfo( 'name' );
+	$description = get_bloginfo( 'description' );
+	$url         = home_url( '/' );
+	$image       = get_theme_file_uri( 'assets/img/portrait.svg' );
+	$phone       = '+989151195197';
+
+	printf( '<meta name="description" content="%s">' . "\n", esc_attr( $description ) );
+	printf( '<meta name="keywords" content="%s">' . "\n", esc_attr( 'وکیل مشهد، وکیل زن مشهد، بهترین وکیل مشهد، وکیل پایه یک مشهد، وکیل خانواده مشهد، وکیل کیفری مشهد' ) );
+	printf( '<link rel="canonical" href="%s">' . "\n", esc_url( $url ) );
+	printf( '<meta property="og:type" content="website">' . "\n" );
+	printf( '<meta property="og:locale" content="fa_IR">' . "\n" );
+	printf( '<meta property="og:site_name" content="%s">' . "\n", esc_attr( $name ) );
+	printf( '<meta property="og:title" content="%s">' . "\n", esc_attr( wp_get_document_title() ) );
+	printf( '<meta property="og:description" content="%s">' . "\n", esc_attr( $description ) );
+	printf( '<meta property="og:url" content="%s">' . "\n", esc_url( $url ) );
+	printf( '<meta property="og:image" content="%s">' . "\n", esc_url( $image ) );
+	printf( '<meta name="twitter:card" content="summary_large_image">' . "\n" );
+
+	$schema = array(
+		'@context' => 'https://schema.org',
+		'@graph'   => array(
+			array(
+				'@type'       => 'LegalService',
+				'@id'         => $url . '#office',
+				'name'        => $name,
+				'description' => $description,
+				'url'         => $url,
+				'telephone'   => $phone,
+				'image'       => $image,
+				'areaServed'  => array(
+					'@type' => 'City',
+					'name'  => 'مشهد',
+				),
+				'address'     => array(
+					'@type'           => 'PostalAddress',
+					'streetAddress'   => 'بلوار صیاد شیرازی، نبش صیاد ۱۳، ساختمان ایساتیس، طبقه اول',
+					'addressLocality' => 'مشهد',
+					'addressRegion'   => 'خراسان رضوی',
+					'addressCountry'  => 'IR',
+				),
+			),
+			array(
+				'@type'    => 'Person',
+				'@id'      => $url . '#lawyer',
+				'name'     => 'هاله خلیلی',
+				'jobTitle' => 'وکیل پایه یک دادگستری',
+				'alumniOf' => array(
+					'@type' => 'CollegeOrUniversity',
+					'name'  => 'دانشگاه فردوسی مشهد',
+				),
+			),
+		),
+	);
+
+	echo '<script type="application/ld+json">' . wp_json_encode( $schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . '</script>' . "\n";
+}
+add_action( 'wp_head', 'vakil_seo_meta' );

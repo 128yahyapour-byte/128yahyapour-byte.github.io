@@ -1818,3 +1818,135 @@ body::after {
     display: none;
   }
 }
+
+
+/* ==========================================================================
+   نوار ابزار بالای سایت و دکمه‌ی تماس
+   ========================================================================== */
+
+.vk-topbar {
+  background: var(--vk-ink);
+  color: #cdd4de;
+  font-size: 0.79rem;
+}
+
+.vk-topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 40px;
+}
+
+.vk-topbar__links {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.vk-topbar__links::-webkit-scrollbar {
+  display: none;
+}
+
+.vk-topbar__links a {
+  display: inline-block;
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+  color: #e8e3d9;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s, color 0.25s;
+}
+
+.vk-topbar__links a:hover,
+.vk-topbar__links a:focus-visible {
+  background: rgba(200, 164, 92, 0.18);
+  color: var(--vk-gold-2);
+}
+
+.vk-topbar__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  white-space: nowrap;
+}
+
+.vk-topbar__meta p {
+  margin: 0;
+}
+
+.vk-topbar__meta a {
+  color: var(--vk-gold-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.vk-topbar__meta a:hover {
+  color: #fff;
+}
+
+/* دکمه‌ی شناور تماس */
+.vk-call {
+  position: fixed;
+  inset-inline-end: 18px;
+  bottom: 18px;
+  z-index: 65;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 999px;
+  background: var(--vk-gold);
+  color: #1a1206;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  box-shadow: 0 22px 44px -20px rgba(11, 18, 32, 0.75);
+  transition: transform 0.25s var(--vk-ease), box-shadow 0.25s;
+}
+
+.vk-call:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 26px 50px -18px rgba(11, 18, 32, 0.8);
+}
+
+.vk-call svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+/* لنگرها زیر سربرگ چسبان نروند */
+[id] {
+  scroll-margin-top: 104px;
+}
+
+@media (max-width: 720px) {
+  .vk-topbar__meta .vk-topbar__mail,
+  .vk-topbar .wp-block-group.vk-topbar__meta .vk-topbar__mail {
+    display: none;
+  }
+
+  .vk-topbar__inner {
+    flex-wrap: nowrap;
+    gap: 0.6rem;
+  }
+
+  .vk-call {
+    inset-inline-end: 12px;
+    bottom: 12px;
+    padding: 0.7rem 1rem;
+    font-size: 0.86rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vk-call:hover {
+    transform: none;
+  }
+}

@@ -28,8 +28,8 @@
 
 		<!-- wp:group {"className":"vk-cards","layout":{"type":"default"}} -->
 		<div class="wp-block-group vk-cards">
-			<!-- wp:group {"className":"vk-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group vk-card">
+			<!-- wp:group {"anchor":"service-civil","className":"vk-card","layout":{"type":"default"}} -->
+			<div class="wp-block-group vk-card" id="service-civil">
 				<!-- wp:paragraph {"className":"vk-card__num"} -->
 				<p class="vk-card__num">۰۱</p>
 				<!-- /wp:paragraph -->
@@ -45,8 +45,8 @@
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:group {"className":"vk-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group vk-card">
+			<!-- wp:group {"anchor":"service-criminal","className":"vk-card","layout":{"type":"default"}} -->
+			<div class="wp-block-group vk-card" id="service-criminal">
 				<!-- wp:paragraph {"className":"vk-card__num"} -->
 				<p class="vk-card__num">۰۲</p>
 				<!-- /wp:paragraph -->
@@ -62,8 +62,8 @@
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:group {"className":"vk-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group vk-card">
+			<!-- wp:group {"anchor":"service-family","className":"vk-card","layout":{"type":"default"}} -->
+			<div class="wp-block-group vk-card" id="service-family">
 				<!-- wp:paragraph {"className":"vk-card__num"} -->
 				<p class="vk-card__num">۰۳</p>
 				<!-- /wp:paragraph -->
@@ -79,8 +79,8 @@
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:group {"className":"vk-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group vk-card">
+			<!-- wp:group {"anchor":"service-property","className":"vk-card","layout":{"type":"default"}} -->
+			<div class="wp-block-group vk-card" id="service-property">
 				<!-- wp:paragraph {"className":"vk-card__num"} -->
 				<p class="vk-card__num">۰۴</p>
 				<!-- /wp:paragraph -->
@@ -96,8 +96,8 @@
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:group {"className":"vk-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group vk-card">
+			<!-- wp:group {"anchor":"service-contract","className":"vk-card","layout":{"type":"default"}} -->
+			<div class="wp-block-group vk-card" id="service-contract">
 				<!-- wp:paragraph {"className":"vk-card__num"} -->
 				<p class="vk-card__num">۰۵</p>
 				<!-- /wp:paragraph -->
@@ -113,8 +113,8 @@
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:group {"className":"vk-card vk-card--dark","layout":{"type":"default"}} -->
-			<div class="wp-block-group vk-card vk-card--dark">
+			<!-- wp:group {"anchor":"service-consult","className":"vk-card vk-card--dark","layout":{"type":"default"}} -->
+			<div class="wp-block-group vk-card vk-card--dark" id="service-consult">
 				<!-- wp:paragraph {"className":"vk-card__num"} -->
 				<p class="vk-card__num">۰۶</p>
 				<!-- /wp:paragraph -->
