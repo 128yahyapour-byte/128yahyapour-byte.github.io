@@ -30,7 +30,7 @@
 				<!-- wp:buttons {"className":"vk-cta__actions"} -->
 				<div class="wp-block-buttons vk-cta__actions">
 					<!-- wp:button {"className":"vk-btn-gold"} -->
-					<div class="wp-block-button vk-btn-gold"><a class="wp-block-button__link wp-element-button" href="tel:+982188990011">۰۲۱-۸۸۹۹۰۰۱۱</a></div>
+					<div class="wp-block-button vk-btn-gold"><a class="wp-block-button__link wp-element-button" href="tel:+989151195197">۰۹۱۵-۱۱۹-۵۱۹۷</a></div>
 					<!-- /wp:button -->
 					<!-- wp:button {"className":"vk-btn-ghost"} -->
 					<div class="wp-block-button vk-btn-ghost"><a class="wp-block-button__link wp-element-button" href="#contact">ثبت درخواست</a></div>

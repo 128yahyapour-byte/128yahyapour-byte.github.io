@@ -15,7 +15,7 @@
 		<!-- wp:group {"className":"vk-hero__copy","layout":{"type":"default"}} -->
 		<div class="wp-block-group vk-hero__copy">
 			<!-- wp:paragraph {"className":"vk-eyebrow"} -->
-			<p class="vk-eyebrow">وکیل پایه یک دادگستری — تهران</p>
+			<p class="vk-eyebrow">هاله خلیلی — وکیل پایه یک دادگستری</p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:heading {"level":1,"className":"vk-hero__title"} -->

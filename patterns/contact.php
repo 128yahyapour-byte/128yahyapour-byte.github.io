@@ -35,21 +35,10 @@
 					<!-- wp:group {"className":"vk-contact__item","layout":{"type":"default"}} -->
 					<div class="wp-block-group vk-contact__item">
 						<!-- wp:paragraph {"className":"vk-contact__label"} -->
-						<p class="vk-contact__label">تلفن دفتر</p>
+						<p class="vk-contact__label">تلفن و واتس‌اپ</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value"><a href="tel:+982188990011" dir="ltr">۰۲۱-۸۸۹۹۰۰۱۱</a></p>
-						<!-- /wp:paragraph -->
-					</div>
-					<!-- /wp:group -->
-
-					<!-- wp:group {"className":"vk-contact__item","layout":{"type":"default"}} -->
-					<div class="wp-block-group vk-contact__item">
-						<!-- wp:paragraph {"className":"vk-contact__label"} -->
-						<p class="vk-contact__label">پیام‌رسان و واتس‌اپ</p>
-						<!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value"><a href="tel:+989121234567" dir="ltr">۰۹۱۲-۱۲۳۴۵۶۷</a></p>
+						<p class="vk-contact__value"><a href="tel:+989151195197" dir="ltr">۰۹۱۵-۱۱۹-۵۱۹۷</a></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
@@ -60,7 +49,7 @@
 						<p class="vk-contact__label">رایانامه</p>
 						<!-- /wp:paragraph -->
 						<!-- wp:paragraph {"className":"vk-contact__value"} -->
-						<p class="vk-contact__value"><a href="mailto:office@mohammadi-law.ir" dir="ltr">office@mohammadi-law.ir</a></p>
+						<p class="vk-contact__value"><a href="mailto:office@khalili-law.ir" dir="ltr">office@khalili-law.ir</a></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
