@@ -485,9 +485,10 @@ a {
 }
 
 .vk-eyebrow {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 0.7rem;
+  max-width: 30em;
   margin: 0 0 1.1rem;
   font-size: 0.86rem;
   font-weight: 500;
@@ -579,18 +580,6 @@ a {
   transform-style: preserve-3d;
   transition: box-shadow 0.35s var(--vk-ease);
   will-change: transform;
-}
-
-.vk-idcard__head {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.7rem 1rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  color: var(--vk-gold-2);
-  border-bottom: 1px dashed var(--vk-gold-3);
 }
 
 .vk-idcard__photo {
