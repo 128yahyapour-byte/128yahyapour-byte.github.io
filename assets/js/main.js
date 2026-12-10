@@ -217,4 +217,23 @@
       });
     });
   });
+
+  /* ---------- اسکلتون و نمایش نرم تصویر پرتره ---------- */
+
+  var portrait = doc.querySelector(".vk-idcard__photo");
+  var portraitLoading = doc.querySelector(".vk-idcard__loading");
+
+  function portraitReady() {
+    if (portrait) portrait.classList.add("is-loaded");
+    if (portraitLoading) portraitLoading.classList.add("is-done");
+  }
+
+  if (portrait) {
+    if (portrait.complete && portrait.naturalWidth > 0) {
+      portraitReady();
+    } else {
+      portrait.addEventListener("load", portraitReady);
+      portrait.addEventListener("error", portraitReady);
+    }
+  }
 })();
