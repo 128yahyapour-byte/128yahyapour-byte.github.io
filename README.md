@@ -109,6 +109,7 @@
 | `assets/img/portrait.jpg` | عکس واقعی پرتره وکیل (۴:۵) |
 | `assets/img/design-preview.svg` | ماکت طرح صفحه اصلی (نمای موبایل) برای مستندات |
 | `robots.txt` و `sitemap.xml` | راهنمای خزنده‌های گوگل و نقشه‌ی سایت |
+| `vakil-khan-mashhad.html` | برگه‌ی فرود سئوی «وکیل خانم در مشهد» (پیوندها در پابرگ) |
 
 ---
 
